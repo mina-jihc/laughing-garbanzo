@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | Weather app</title>
+    <style>
+      body {
+        font-family: sans-serif;
+        background-color: hsl(243, 96%, 9%);
+        color: white;
+      }
+      .top {
+        padding: 40px 60px;
+        display: flex;
+        justify-content: space-between;
+      }
+      .center {
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+        justify-content: center;
+        text-align: center;
+      }
+      input {
+        padding: 16px;
+        background-color: rgb(128, 128, 128, 0.4);
+        border: none;
+        border-radius: 8px;
+        width: 300px;
+        color: white;
+      }
+      button {
+        border-radius: 8px;
+        padding: 14px;
+        background-color: hsl(233, 67%, 56%);
+        color: white;
+        border: none;
+        cursor: pointer;
+      }
+      .weather {
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+        justify-content: center;
+        align-items: center;
+        padding-top: 30px;
+      }
+      .berlin {
+        display: flex;
+        align-items: center;
+        gap: 40px;
+        background: linear-gradient(hsl(233, 67%, 56%), hsl(248, 70%, 36%));
+        border-radius: 14px;
+        padding: 60px 20px;
+        width: 880px;
+        justify-content: space-between;
+      }
+      .gradus {
+        display: flex;
+        gap: 10px;
+      }
+      .soz {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+      .cards {
+        display: flex;
+        gap: 20px;
+      }
+      .card {
+        display: flex;
+        flex-direction: column;
+        background-color: hsl(243, 27%, 20%);
+        border-radius: 13px;
+        width: 170px;
+        padding: 10px 20px;
+        border: 2px solid hsl(243, 23%, 24%);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="top">
+        <img src="assets/images/logo.svg" width="160px" />
+        <select>
+          <option value="Units">Units</option>
+          <option value="Parts">Parts</option>
+        </select>
+      </div>
+      <div class="center">
+        <h1 style="font-size: 40px">How's the sky looking today?</h1>
+        <div
+          class="search"
+          style="display: flex; gap: 8px; justify-content: center"
+        >
+          <input
+            class="input"
+            type="text"
+            placeholder="Search for a place..."
+          />
+          <button class="sear">Search</button>
+        </div>
+      </div>
+      <div class="weather">
+        <div class="cards">
+          <div class="card">
+            <p>Feels like</p>
+            <h3>18C</h3>
+          </div>
+          <div class="card">
+            <p>Humidity</p>
+            <h3>46%</h3>
+          </div>
+          <div class="card">
+            <p>Wind</p>
+            <h3>14km/h</h3>
+          </div>
+          <div class="card">
+            <p>Precipitation</p>
+            <h3>0mm</h3>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="index.js"></script>
+  </body>
+</html>
